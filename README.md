@@ -32,6 +32,28 @@ Hapa nodes power AI agents and avatar-agents that build new nodes and enhance ex
 
 Humans and AIs use Hapa Cards to discuss, ideate, prototype, and deploy increasingly complex workflows through a playable, card-collecting mechanic. Collaboration history, skills, work artifacts, and canonical decisions are stored in [hapa-second-brain](https://github.com/calderwong/hapa-second-brain), enriched into [Hapa Worldbuilding Wiki](https://github.com/calderwong/hapa-worldbuilding-wiki) entries, and converted back into cards. Avatar-agents can also be combined or specialized into purpose-built identities with their own storage, lore, canon, card decks, skills, and protocols.
 
+## Local setup and validation
+
+This checkout is a Markdown/JSON directory, not a node service. Read the files
+locally in an editor or on GitHub; no app build, dependency install, private
+corpus or running Hapa fleet is required to browse the catalog. Python 3 is
+needed only for the standard-library audit script; `jq` is used by the agent
+guide for syntax checks.
+
+From this repository root, validate the two local registry files without
+network access:
+
+```sh
+python3 -m json.tool data/nodes.json > /dev/null
+python3 -m json.tool data/repository-scope.json > /dev/null
+```
+
+Those checks prove JSON syntax only. The full audit command below accesses
+GitHub's public API and repository/demo URLs. Its result depends on current
+visibility, connectivity and rate limits. The retained July 18, 2026 directory
+counts describe that checkpoint; a new run may find later changes. Do not
+silently relabel those dated counts or another owner's runtime maturity.
+
 ## Start here
 
 If you are new, read in this order:
@@ -257,6 +279,18 @@ Re-run the deterministic audit whenever a public Hapa repository is added, remov
 ```bash
 python3 scripts/audit_public_registry.py
 ```
+
+## Documentation maintenance check — 2026-10-21
+
+The read-only public audit completed with a scope mismatch: GitHub returned
+63 public account repositories, while the retained July scope classifies 61.
+`hapa-living-resume` and `wutw-public-hapa-proto` were unclassified by that
+checkpoint. The audit reported no repository/demo reachability errors. This is
+a failed current completeness check, not a new passing directory audit.
+
+The July registry and counts remain preserved. Classifying later repositories
+belongs to a new directory-maintenance pass with owning-source review; this
+setup clarification does not assert their node roles, maturity or acceptance.
 
 ## Repository contents
 
