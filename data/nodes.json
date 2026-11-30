@@ -1,11 +1,11 @@
 {
   "schemaVersion": "hapa.awesome.nodes.v0.2",
   "generatedFor": "hapa-awesome",
-  "auditedAt": "2026-07-18",
+  "auditedAt": "2026-11-30",
   "scope": "Public, reachable repositories in the Calder Wong GitHub account that are Hapa entry points, nodes, apps, registries, operator surfaces, or clearly labeled experiments.",
   "publicationStatus": {
-    "publishedRepos": 50,
-    "reachableRepos": 50,
+    "publishedRepos": 54,
+    "reachableRepos": 54,
     "brokenRepositoryLinks": 0,
     "source": "GitHub public-repository API plus direct HTTP reachability audit"
   },
@@ -59,6 +59,10 @@
     {"name":"hapa-red-team","repo":"calderwong/hapa-red-team","url":"https://github.com/calderwong/hapa-red-team","family":"agents-trust","role":"Authorized defensive observation, evidence, Findings, and repair memory workbench.","status":"Lovable local MVP; no arbitrary remote attack execution."},
     {"name":"hapa-open-tasks-node","repo":"calderwong/hapa-open-tasks-node","url":"https://github.com/calderwong/hapa-open-tasks-node","family":"tasks-archives","role":"Operational Kanban/task node."},
     {"name":"hapa-proto0.00.00.7-visualizer","repo":"calderwong/hapa-proto0.00.00.7-visualizer","url":"https://github.com/calderwong/hapa-proto0.00.00.7-visualizer","family":"experiments-archives","role":"Historical Hapa visualizer experiment retained for archaeology."},
-    {"name":"hapa-scratchpad","repo":"calderwong/hapa-scratchpad","url":"https://github.com/calderwong/hapa-scratchpad","family":"experiments-archives","role":"Public Hapa scratchpad and exploratory source package."}
+    {"name":"hapa-scratchpad","repo":"calderwong/hapa-scratchpad","url":"https://github.com/calderwong/hapa-scratchpad","family":"experiments-archives","role":"Public Hapa scratchpad and exploratory source package."},
+    {"name":"hapa-ecosystem-explorer","repo":"calderwong/hapa-ecosystem-explorer","url":"https://github.com/calderwong/hapa-ecosystem-explorer","family":"front-door","role":"Interactive public Hapa directory and browser-local Flowcraft viewer."},
+    {"name":"hapa-living-resume","repo":"calderwong/hapa-living-resume","url":"https://github.com/calderwong/hapa-living-resume","family":"primary-app","role":"Static prototype for source-aware professional evidence and agent discovery."},
+    {"name":"hapa-verseUs-prototype","repo":"calderwong/hapa-verseUs-prototype","url":"https://github.com/calderwong/hapa-verseUs-prototype","family":"primary-app","role":"Hapa Versus tactical game prototype targeting the draft Hapa Node Standard."},
+    {"name":"wutw-public-hapa-proto","repo":"calderwong/wutw-public-hapa-proto","url":"https://github.com/calderwong/wutw-public-hapa-proto","family":"experiments-archives","role":"Hapa experiment fork of the CC0 Worlds Upon The Wind game, with upstream attribution."}
   ]
 }

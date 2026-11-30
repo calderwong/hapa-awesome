@@ -4,7 +4,7 @@ Hapa is a local-first AI, worldbuilding, media, memory, and agent ecosystem. It 
 
 This repository is the intended first GitHub entry point for Hapa. Start here when you want to understand the full scope of the nodes and systems, the protocol that holds them together, how the nodes relate, and how to use them safely.
 
-Status: public-directory audit completed 2026-07-18. The machine-readable registry contains 50 public, directly reachable Hapa repositories and no dead repository links. The companion [repository-scope ledger](data/repository-scope.json) accounts for all 61 public repositories on the `calderwong` account: 50 Hapa repositories, 2 supporting WikiDict forks pinned by Hapa Language, and 9 other public account repositories that are not currently asserted to be Hapa nodes. Local-only and private Hapa systems may still be named for context, but they are not presented as public GitHub destinations.
+Status: public-directory audit completed 2026-11-30. The machine-readable registry contains 54 public, directly reachable Hapa repositories and no dead repository links. The companion [repository-scope ledger](data/repository-scope.json) accounts for all 65 public repositories on the `calderwong` account: 54 Hapa repositories, 2 supporting WikiDict forks pinned by Hapa Language, and 9 other public account repositories that are not currently asserted to be Hapa nodes. Local-only and private Hapa systems may still be named for context, but they are not presented as public GitHub destinations.
 
 ## Current stage and artist-kit model
 
@@ -243,7 +243,7 @@ When in doubt, publish a pointer or manifest and keep the payload in the local v
 
 ## Current verified state
 
-- Public repository registry audit: 2026-07-18.
+July 18, 2026 directory checkpoint:
 - Public Hapa-related repositories registered: 50.
 - Registry repository URLs reachable: 50.
 - Broken repository URLs in the registry: 0.

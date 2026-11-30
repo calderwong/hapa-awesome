@@ -1,15 +1,17 @@
 # Hapa Node Catalog
 
-This catalog lists the 50 public Hapa GitHub repositories verified on 2026-07-18. Every linked repository returned a public HTTP 200 response during the audit. The canonical machine-readable form is [`data/nodes.json`](../data/nodes.json). The [repository-scope ledger](REPOSITORY_SCOPE.md) separately accounts for supporting inputs and other public account repositories so they are not silently omitted or mislabeled as Hapa nodes. Treat every Hapa entry as First Pass / Prototype Stage unless its owning README declares a narrower, evidence-backed state; public visibility is discovery, not a stability, partnership, endorsement, or license claim.
+This catalog lists the 54 public Hapa GitHub repositories verified on 2026-11-30. Every linked repository returned a public HTTP 200 response during the audit. The canonical machine-readable form is [`data/nodes.json`](../data/nodes.json). The [repository-scope ledger](REPOSITORY_SCOPE.md) separately accounts for supporting inputs and other public account repositories so they are not silently omitted or mislabeled as Hapa nodes. Treat every Hapa entry as First Pass / Prototype Stage unless its owning README declares a narrower, evidence-backed state; public visibility is discovery, not a stability, partnership, endorsement, or license claim.
 
 ## Live public entry points
 
 - [Hapa Scroll Site](https://calderwong.github.io/hapa-scroll-site/) — cinematic, scroll-driven ecosystem and Card tour.
-- [Hapa Node Atlas](https://calderwong.github.io/hapa-node-atlas/) — visual atlas with embedded prototype surfaces and the complete 50-repository source route.
+- [Hapa Node Atlas](https://calderwong.github.io/hapa-node-atlas/) — visual atlas with embedded prototype surfaces and the published visual source route.
 - [Hapa front door](https://github.com/calderwong/hapa) — architecture, operating model, local Node Map, and participation guidance.
 - [Hapa Awesome](https://github.com/calderwong/hapa-awesome) — this canonical public source directory.
 
 ## Front door, canon, and operations
+
+- [hapa-ecosystem-explorer](https://github.com/calderwong/hapa-ecosystem-explorer) — Interactive public Hapa directory and browser-local Flowcraft viewer.
 
 | Node | Repository | What it owns | Related protocols |
 | --- | --- | --- | --- |
@@ -25,6 +27,9 @@ This catalog lists the 50 public Hapa GitHub repositories verified on 2026-07-18
 | Hapa Telemetry Node | [calderwong/hapa-telemetry-node](https://github.com/calderwong/hapa-telemetry-node) | Health, discovery, launcher, node registry, and capability surfaces. | Local-first runtime, node ownership. |
 
 ## Primary app and user-facing surfaces
+
+- [hapa-living-resume](https://github.com/calderwong/hapa-living-resume) — Static prototype for source-aware professional evidence and agent discovery.
+- [hapa-verseUs-prototype](https://github.com/calderwong/hapa-verseUs-prototype) — Hapa Versus tactical game prototype targeting the draft Hapa Node Standard.
 
 | Node | Repository | What it owns | Related protocols |
 | --- | --- | --- | --- |
@@ -82,6 +87,8 @@ This catalog lists the 50 public Hapa GitHub repositories verified on 2026-07-18
 | Hapa Red Team | [calderwong/hapa-red-team](https://github.com/calderwong/hapa-red-team) | Lovable local MVP for authorized defensive observation, evidence, Findings, and repair memory; no arbitrary remote attack execution. | Explicit authorization, evidence custody, defensive boundary. |
 
 ## Tasks, archives, production records, and historical references
+
+- [wutw-public-hapa-proto](https://github.com/calderwong/wutw-public-hapa-proto) — Hapa experiment fork of the CC0 Worlds Upon The Wind game, with upstream attribution.
 
 | Node | Repository | What it owns | Related protocols |
 | --- | --- | --- | --- |
