@@ -258,6 +258,13 @@ Re-run the deterministic audit whenever a public Hapa repository is added, remov
 python3 scripts/audit_public_registry.py
 ```
 
+## Verify the checked-in directory
+
+Use a Markdown reader to browse this directory. To check the attached registry
+locally, run `python3 -m json.tool data/nodes.json > /dev/null`. This checks
+syntax. The registry audit above checks GitHub reachability and coverage and
+records its own observation date.
+
 ## Repository contents
 
 - [README.md](README.md) - broad overview, node families, and first-entry orientation.

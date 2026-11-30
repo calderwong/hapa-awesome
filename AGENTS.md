@@ -35,3 +35,11 @@ jq empty data/nodes.json
 jq empty data/repository-scope.json
 python3 scripts/audit_public_registry.py
 ```
+
+## Directory source ownership
+
+Keep Hapa-owned nodes, forks, integrated upstreams and historical records
+distinct. The directory routes readers to source owners. Each owner controls
+its own runtime, maturity claims, records and license. Substantiate changes
+to public links, counts and visibility with dated registry evidence. For a
+documentation-only change, check local links, JSON and the Git diff.
