@@ -1,6 +1,8 @@
 # Hapa Node Catalog
 
-This catalog lists the 54 public Hapa GitHub repositories verified on 2026-11-30. Every linked repository returned a public HTTP 200 response during the audit. The canonical machine-readable form is [`data/nodes.json`](../data/nodes.json). The [repository-scope ledger](REPOSITORY_SCOPE.md) separately accounts for supporting inputs and other public account repositories so they are not silently omitted or mislabeled as Hapa nodes. Treat every Hapa entry as First Pass / Prototype Stage unless its owning README declares a narrower, evidence-backed state; public visibility is discovery, not a stability, partnership, endorsement, or license claim.
+This catalog lists the 58 public Hapa GitHub repositories verified on 2026-12-11. Every linked repository returned a public HTTP 200 response during the audit. The canonical machine-readable form is [`data/nodes.json`](../data/nodes.json). The [repository-scope ledger](REPOSITORY_SCOPE.md) separately accounts for supporting inputs and other public account repositories so they are not silently omitted or mislabeled as Hapa nodes. Treat every Hapa entry as First Pass / Prototype Stage unless its owning README declares a narrower, evidence-backed state; public visibility is discovery, not a stability, partnership, endorsement, or license claim.
+
+The December update adds Dreamer, Harness and Writers’ Room and identifies Hapa Prototype Demos as a historical gallery. The five offline previews link directly to their project sites.
 
 ## Live public entry points
 
@@ -17,6 +19,7 @@ This catalog lists the 54 public Hapa GitHub repositories verified on 2026-11-30
 | --- | --- | --- | --- |
 | Hapa | [calderwong/hapa](https://github.com/calderwong/hapa) | Front-door app/repo map, Node Space, high-level flow, and orientation docs. | README contract, node ownership, link hygiene. |
 | Hapa Awesome | [calderwong/hapa-awesome](https://github.com/calderwong/hapa-awesome) | Canonical public repository registry and first-entry guide. | Public discovery, link hygiene, repository traversal. |
+| Hapa Prototype Demos | [calderwong/hapa-prototype-demos](https://github.com/calderwong/hapa-prototype-demos) | Historical gallery of detached prototype front ends. Each project maintains its source and current demo in its own repository. | Public discovery, source ownership. |
 | Hapa Node Atlas | [calderwong/hapa-node-atlas](https://github.com/calderwong/hapa-node-atlas) ([live demo](https://calderwong.github.io/hapa-node-atlas/)) | Public visual atlas, app-surface embeds, and GitHub Pages brochure. | Public discovery, visual orientation. |
 | Hapa Graphify | [calderwong/hapa-graphify](https://github.com/calderwong/hapa-graphify) | Graph compiler and explorer across nodes, repositories, protocols, boards, and memory sources. | Provenance, bounded exploration, source ownership. |
 | Hapa Scroll Site | [calderwong/hapa-scroll-site](https://github.com/calderwong/hapa-scroll-site) ([live demo](https://calderwong.github.io/hapa-scroll-site/)) | Scroll-driven cinematic ecosystem brochure with explorable Hapa Cards. | Public discovery, media provenance. |
@@ -24,6 +27,7 @@ This catalog lists the 54 public Hapa GitHub repositories verified on 2026-11-30
 | Overwatch | [calderwong/overwatch](https://github.com/calderwong/overwatch) | Operations knowledgebase, source index, protocols, runbooks, inventories, and evidence. | Board evidence, handoff, publication protocol. |
 | Hapa Quest Keeper | [calderwong/hapa-quest-keeper](https://github.com/calderwong/hapa-quest-keeper) | Consolidated Hapa quest board and board coverage auditor. | Board evidence, node ownership. |
 | Hapa Overwatch Kanban | [calderwong/hapa-overwatch-kanban](https://github.com/calderwong/hapa-overwatch-kanban) | Append-only per-project Kanban/event-log app. | Board evidence, handoff. |
+| Hapa Harness | [calderwong/hapa-harness](https://github.com/calderwong/hapa-harness) ([offline prototype demo](https://calderwong.github.io/hapa-harness/)) | Local supervisor for Red with owner-backed memory and an integrated upstream Pi agent loop. Prototype. Native worker qualification remains open. | Task handoff, artifact verification. |
 | Hapa Telemetry Node | [calderwong/hapa-telemetry-node](https://github.com/calderwong/hapa-telemetry-node) | Health, discovery, launcher, node registry, and capability surfaces. | Local-first runtime, node ownership. |
 
 ## Primary app and user-facing surfaces
@@ -42,11 +46,13 @@ This catalog lists the 54 public Hapa GitHub repositories verified on 2026-11-30
 | Hapa Wiki Viewer | [calderwong/hapa-wiki-viewer](https://github.com/calderwong/hapa-wiki-viewer) | Electron/local app for browsing the Markdown wiki. | Canon boundary, local-first runtime. |
 | Hapa Living Comic | [calderwong/hapa-living-comic](https://github.com/calderwong/hapa-living-comic) | Native living-comic viewer/editor for story panels and media-backed narrative presentation. | Media custody, canon promotion. |
 | Hapa Spaceship Desktop Hijack | [calderwong/hapa-spaceship-desktop-hijack](https://github.com/calderwong/hapa-spaceship-desktop-hijack) | Janus/spaceship desktop surface prototype. | Local-first runtime, world-state protocol. |
-| Hapa Wisdom Studio | [calderwong/hapa-wisdom-studio](https://github.com/calderwong/hapa-wisdom-studio) | Working MVP for Card-guided writing, source-labeled story evidence, and reversible revision; Overwind publication remains planned. | Source custody, Card Experience, bounded inference. |
+| Hapa Dreamer | [calderwong/hapa-dreamer](https://github.com/calderwong/hapa-dreamer) ([offline prototype demo](https://calderwong.github.io/hapa-dreamer/)) | Coordinates review runs and builds evidence-linked narratives from saved source snapshots. Prototype. Native owners retain the underlying records. | Source custody, provenance. |
+| Hapa Writers’ Room | [calderwong/hapa-writers-room](https://github.com/calderwong/hapa-writers-room) ([offline prototype demo](https://calderwong.github.io/hapa-writers-room/)) | Prototype source handoff for reviewing writing passes with fictional fixtures. The full native Electron app is outside the handoff. | Source custody, revision review. |
+| Hapa Wisdom Studio | [calderwong/hapa-wisdom-studio](https://github.com/calderwong/hapa-wisdom-studio) ([offline prototype demo](https://calderwong.github.io/hapa-wisdom-studio/)) | Working MVP for Card-guided writing, source-labeled story evidence, and reversible revision; Overwind publication remains planned. | Source custody, Card Experience, bounded inference. |
 | Hapa Avatar Builder | [calderwong/hapa-avatar-builder](https://github.com/calderwong/hapa-avatar-builder) | Canonical local checkout for Avatar Card, Tarot Library/Draw, and media embodiment; not a stable release. | Media custody, creator attribution, Card ownership. |
 | Hapa Roomlet | [calderwong/hapa-roomlet](https://github.com/calderwong/hapa-roomlet) | Working local prototype participant client for Avatar Builder Tarot rooms; distinct-network and signed-release proof remain pending. | Local-first runtime, invite authority, participant custody. |
 | Hapa Subscriber App | [calderwong/hapa-subscriber-app](https://github.com/calderwong/hapa-subscriber-app) | First-pass static subscriber-experience UI sketch; no service, persistence, Card connection, contract, or commerce authority. | Prototype truth, commerce boundary. |
-| Hapa Language | [calderwong/hapa-language](https://github.com/calderwong/hapa-language) | Verified Prototype 0.1 local-first multilingual Meaning Cards world across UI/API/CLI; ten bundled Cards remain candidate/inference and are not accepted for teaching. | Pedagogical truth, provenance, private learner custody. |
+| Hapa Language | [calderwong/hapa-language](https://github.com/calderwong/hapa-language) ([offline prototype demo](https://calderwong.github.io/hapa-language/)) | Verified Prototype 0.1 local-first multilingual Meaning Cards world across UI/API/CLI; ten bundled Cards remain candidate/inference and are not accepted for teaching. | Pedagogical truth, provenance, private learner custody. |
 
 ## Memory, source, and retrieval
 

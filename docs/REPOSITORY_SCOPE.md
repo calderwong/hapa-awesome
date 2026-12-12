@@ -1,17 +1,19 @@
 # Public Repository Scope
 
-This ledger explains what “complete” means for Hapa's public GitHub directory as of 2026-11-30. It prevents two opposite errors: silently missing a public Hapa repository, and claiming that every repository on Calder Wong's public account is a Hapa node.
+This ledger explains what “complete” means for Hapa's public GitHub directory as of 2026-12-11. It prevents two opposite errors: silently missing a public Hapa repository, and claiming that every repository on Calder Wong's public account is a Hapa node.
 
 ## Account-wide audit
 
 | Classification | Count | Meaning |
 | --- | ---: | --- |
-| Public Hapa repositories | 54 | Directly reachable Hapa apps, nodes, protocols, operations surfaces, and labeled experiments in [`data/nodes.json`](../data/nodes.json). |
+| Public Hapa repositories | 58 | Directly reachable Hapa apps, nodes, protocols, operations surfaces, and labeled experiments in [`data/nodes.json`](../data/nodes.json). |
 | Public supporting repositories | 2 | Source inputs used by Hapa, but not owned or described as Hapa nodes. |
 | Other public account repositories | 9 | Public account projects or forks without current evidence that they belong in the Hapa node registry. |
-| Total public account repositories | 65 | Every public repository returned by GitHub for `calderwong` is classified exactly once. |
+| Total public account repositories | 69 | Every public repository returned by GitHub for `calderwong` is classified exactly once. |
 
 The machine-readable boundary is [`data/repository-scope.json`](../data/repository-scope.json). `scripts/audit_public_registry.py` compares its union with GitHub's public-repository API, so a new public repository cannot remain silently unclassified.
+
+The December 11 catalog includes Dreamer, Harness and Writers’ Room as project repositories and Hapa Prototype Demos as a historical gallery. The scope ledger references these entries through `publicHapaRegistry`.
 
 ## Supporting sources, not Hapa nodes
 

@@ -4,7 +4,7 @@ Hapa is a local-first AI, worldbuilding, media, memory, and agent ecosystem. It 
 
 This repository is the intended first GitHub entry point for Hapa. Start here when you want to understand the full scope of the nodes and systems, the protocol that holds them together, how the nodes relate, and how to use them safely.
 
-Status: public-directory audit completed 2026-11-30. The machine-readable registry contains 54 public, directly reachable Hapa repositories and no dead repository links. The companion [repository-scope ledger](data/repository-scope.json) accounts for all 65 public repositories on the `calderwong` account: 54 Hapa repositories, 2 supporting WikiDict forks pinned by Hapa Language, and 9 other public account repositories that are not currently asserted to be Hapa nodes. Local-only and private Hapa systems may still be named for context, but they are not presented as public GitHub destinations.
+Status: public-directory audit completed 2026-12-11. The machine-readable registry contains 58 public, directly reachable Hapa repositories and no dead repository links. The companion [repository-scope ledger](data/repository-scope.json) accounts for all 69 public repositories on the `calderwong` account: 58 Hapa repositories, 2 supporting WikiDict forks pinned by Hapa Language, and 9 other public account repositories that are not currently asserted to be Hapa nodes. Local-only and private Hapa systems may still be named for context, but they are not presented as public GitHub destinations.
 
 ## Current stage and artist-kit model
 
@@ -123,7 +123,9 @@ See [docs/PROTOCOLS.md](docs/PROTOCOLS.md) for the practical version of each pro
 | [Overwatch](https://github.com/calderwong/overwatch) | Operations spine and source index. | You need task protocols, source inventory, runbooks, or cross-node evidence. |
 | [Hapa Quest Keeper](https://github.com/calderwong/hapa-quest-keeper) | Consolidated quest board. | You need a live overview of Hapa app/node boards and coverage status. |
 | [Hapa Overwatch Kanban](https://github.com/calderwong/hapa-overwatch-kanban) | Reusable per-project board engine. | You need append-only task/event boards for a node or project. |
+| [Hapa Harness](https://github.com/calderwong/hapa-harness) ([offline prototype demo](https://calderwong.github.io/hapa-harness/)) | Local supervisor for Red with owner-backed memory and an integrated upstream Pi agent loop. Prototype. Native worker qualification remains open. | Inspect task admission, steering and recovery. |
 | [Hapa Telemetry Node](https://github.com/calderwong/hapa-telemetry-node) | Node discovery and health surface. | You need capability discovery, service status, launchers, or runtime relationship maps. |
+| [Hapa Prototype Demos](https://github.com/calderwong/hapa-prototype-demos) | Historical gallery of detached prototype front ends. Each project maintains its source and current demo in its own repository. | Browse the earlier previews together. |
 | [Hapa Node Atlas](https://github.com/calderwong/hapa-node-atlas) | Public visual atlas. | You want to browse embedded demos and see the ecosystem before choosing a source repo. |
 | [Hapa Graphify](https://github.com/calderwong/hapa-graphify) | Ecosystem graph compiler and explorer. | You need paths across repositories, protocols, boards, wiki records, and memory systems. |
 | [Hapa Scroll Site](https://github.com/calderwong/hapa-scroll-site) | Cinematic scroll-driven brochure. | You want a narrative public tour through Hapa capabilities and Cards. |
@@ -141,11 +143,13 @@ See [docs/PROTOCOLS.md](docs/PROTOCOLS.md) for the practical version of each pro
 | [Hapa Wiki Viewer](https://github.com/calderwong/hapa-wiki-viewer) | Browse the wiki as an app. | You need a local UI for the Markdown wiki instead of raw files. |
 | [Hapa Living Comic](https://github.com/calderwong/hapa-living-comic) | Story panel and narrative surface. | You need media-backed narrative panels, story presentation, or comic-style review. |
 | [Hapa Spaceship Desktop Hijack](https://github.com/calderwong/hapa-spaceship-desktop-hijack) | Janus/spaceship desktop surface. | You need desktop/world surface experiments tied to Janus and the operator shell. |
-| [Hapa Wisdom Studio](https://github.com/calderwong/hapa-wisdom-studio) | Card-guided writing and reversible revision workbench. | You need source-labeled story evidence and bounded Avatar Council/revision flows; Overwind publication is still planned. |
+| [Hapa Dreamer](https://github.com/calderwong/hapa-dreamer) ([offline prototype demo](https://calderwong.github.io/hapa-dreamer/)) | Coordinates review runs and builds evidence-linked narratives from saved source snapshots. Prototype. Native owners retain the underlying records. | Trace a dream edition to its source evidence. |
+| [Hapa Writers’ Room](https://github.com/calderwong/hapa-writers-room) ([offline prototype demo](https://calderwong.github.io/hapa-writers-room/)) | Prototype source handoff for reviewing writing passes with fictional fixtures. The full native Electron app is outside the handoff. | Explore the preview adapter and in-memory writing-pass lifecycle. |
+| [Hapa Wisdom Studio](https://github.com/calderwong/hapa-wisdom-studio) ([offline prototype demo](https://calderwong.github.io/hapa-wisdom-studio/)) | Card-guided writing and reversible revision workbench. | You need source-labeled story evidence and bounded Avatar Council/revision flows; Overwind publication is still planned. |
 | [Hapa Avatar Builder](https://github.com/calderwong/hapa-avatar-builder) | Avatar Card, Tarot Library/Draw, and media embodiment workbench. | You need Avatar/Tarot authoring from the canonical checkout, while accepting that it is not a stable release. |
 | [Hapa Roomlet](https://github.com/calderwong/hapa-roomlet) | Lightweight Avatar Builder Tarot-room participant client. | You need the working local prototype; distinct-network and signed-release proof remain pending. |
 | [Hapa Subscriber App](https://github.com/calderwong/hapa-subscriber-app) | Static subscriber-experience UI sketch. | You need a first-pass visual concept, not a service, Card connection, subscription contract, or commerce system. |
-| [Hapa Language](https://github.com/calderwong/hapa-language) | Local-first multilingual Meaning Cards learning world. | You need the verified Prototype 0.1 UI/API/CLI while preserving that its ten bundled Cards remain candidate/inference and are not accepted for teaching. |
+| [Hapa Language](https://github.com/calderwong/hapa-language) ([offline prototype demo](https://calderwong.github.io/hapa-language/)) | Local-first multilingual Meaning Cards learning world. | You need the verified Prototype 0.1 UI/API/CLI while preserving that its ten bundled Cards remain candidate/inference and are not accepted for teaching. |
 
 ### 3. Memory, source, and retrieval
 
@@ -241,7 +245,7 @@ They should not contain:
 
 When in doubt, publish a pointer or manifest and keep the payload in the local vault.
 
-## Current verified state
+## Directory history and verification
 
 July 18, 2026 directory checkpoint:
 - Public Hapa-related repositories registered: 50.

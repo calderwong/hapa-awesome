@@ -19,6 +19,11 @@ SCOPE_DOC_PATH = ROOT / "docs" / "REPOSITORY_SCOPE.md"
 README_PATH = ROOT / "README.md"
 GITHUB_API = "https://api.github.com/users/calderwong/repos?per_page=100&sort=full_name&type=public"
 LIVE_DEMOS = {
+    "hapa-dreamer": "https://calderwong.github.io/hapa-dreamer/",
+    "hapa-harness": "https://calderwong.github.io/hapa-harness/",
+    "hapa-writers-room": "https://calderwong.github.io/hapa-writers-room/",
+    "hapa-wisdom-studio": "https://calderwong.github.io/hapa-wisdom-studio/",
+    "hapa-language": "https://calderwong.github.io/hapa-language/",
     "hapa-node-atlas": "https://calderwong.github.io/hapa-node-atlas/",
     "hapa-scroll-site": "https://calderwong.github.io/hapa-scroll-site/",
 }
@@ -95,6 +100,12 @@ def main() -> int:
     }
     if scope.get("counts") != expected_counts:
         errors.append(f"scope count mismatch: expected={expected_counts} actual={scope.get('counts')}")
+    published = registry.get("publicationStatus", {})
+    if registry.get("auditedAt") != scope.get("auditedAt"):
+        errors.append("registry and scope audit dates disagree")
+    if published.get("publishedRepos") != len(registered_names):
+        errors.append("published repository count disagrees with registry entries")
+
     required_readme_links = {
         "data/nodes.json",
         "docs/NODES.md",
@@ -106,6 +117,7 @@ def main() -> int:
     if missing_readme_links:
         errors.append(f"README is missing discovery links: {missing_readme_links}")
 
+    reachable = 0
     for entry in entries:
         url = entry["url"]
         if url not in catalog:
@@ -113,6 +125,11 @@ def main() -> int:
         status = url_status(url)
         if status != 200:
             errors.append(f"repository link returned HTTP {status}: {url}")
+        else:
+            reachable += 1
+
+    if published.get("reachableRepos") != reachable or published.get("brokenRepositoryLinks") != len(entries) - reachable:
+        errors.append("published reachability counts disagree with live checks")
 
     entries_by_name = {entry["name"]: entry for entry in entries}
     for name, demo_url in LIVE_DEMOS.items():
